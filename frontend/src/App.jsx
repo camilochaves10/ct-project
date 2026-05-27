@@ -1,122 +1,97 @@
-import { useState } from 'react'
-import reactLogo from './assets/react.svg'
-import viteLogo from './assets/vite.svg'
-import heroImg from './assets/hero.png'
-import './App.css'
-
 function App() {
-  const [count, setCount] = useState(0)
-
   return (
-    <>
-      <section id="center">
-        <div className="hero">
-          <img src={heroImg} className="base" width="170" height="179" alt="" />
-          <img src={reactLogo} className="framework" alt="React logo" />
-          <img src={viteLogo} className="vite" alt="Vite logo" />
-        </div>
+    <main>
+      <nav className="navbar">
+        <h2>Clean Tangerine</h2>
         <div>
-          <h1>Get started</h1>
+          <a href="#services">Services</a>
+          <a href="#about">About</a>
+          <a href="#book">Book Now</a>
+        </div>
+      </nav>
+
+      <section className="hero">
+        <div>
+          <p className="eyebrow">Residential & Commercial Cleaning</p>
+          <h1>A fresh, bright clean for your home or office.</h1>
           <p>
-            Edit <code>src/App.jsx</code> and save to test <code>HMR</code>
+            Clean Tangerine provides reliable, detailed, and friendly cleaning
+            services designed to make your space shine.
+          </p>
+          <a className="button" href="#book">Request a Cleaning</a>
+        </div>
+      </section>
+
+      <section className="trust">
+        <div>Licensed</div>
+        <div>Insured</div>
+        <div>Background Checked</div>
+        <div>Pet Friendly</div>
+      </section>
+
+      <section id="services" className="section">
+        <h2>Our Services</h2>
+        <div className="cards">
+          <div className="card">
+            <h3>Standard Cleaning</h3>
+            <p>Recurring cleanings for kitchens, bathrooms, floors, bedrooms, and living spaces.</p>
+          </div>
+          <div className="card">
+            <h3>Deep Cleaning</h3>
+            <p>A more detailed clean for neglected areas, baseboards, surfaces, and buildup.</p>
+          </div>
+          <div className="card">
+            <h3>Move In / Move Out</h3>
+            <p>Perfect for rentals, new homes, apartments, and property turnovers.</p>
+          </div>
+        </div>
+      </section>
+
+      <section id="about" className="section split">
+        <div>
+          <h2>Our Story</h2>
+          <p>
+            Clean Tangerine was created to bring a fresh, modern, and trustworthy
+            cleaning experience to busy homeowners and businesses.
           </p>
         </div>
-        <button
-          type="button"
-          className="counter"
-          onClick={() => setCount((count) => count + 1)}
-        >
-          Count is {count}
-        </button>
-      </section>
-
-      <div className="ticks"></div>
-
-      <section id="next-steps">
-        <div id="docs">
-          <svg className="icon" role="presentation" aria-hidden="true">
-            <use href="/icons.svg#documentation-icon"></use>
-          </svg>
-          <h2>Documentation</h2>
-          <p>Your questions, answered</p>
-          <ul>
-            <li>
-              <a href="https://vite.dev/" target="_blank">
-                <img className="logo" src={viteLogo} alt="" />
-                Explore Vite
-              </a>
-            </li>
-            <li>
-              <a href="https://react.dev/" target="_blank">
-                <img className="button-icon" src={reactLogo} alt="" />
-                Learn more
-              </a>
-            </li>
-          </ul>
-        </div>
-        <div id="social">
-          <svg className="icon" role="presentation" aria-hidden="true">
-            <use href="/icons.svg#social-icon"></use>
-          </svg>
-          <h2>Connect with us</h2>
-          <p>Join the Vite community</p>
-          <ul>
-            <li>
-              <a href="https://github.com/vitejs/vite" target="_blank">
-                <svg
-                  className="button-icon"
-                  role="presentation"
-                  aria-hidden="true"
-                >
-                  <use href="/icons.svg#github-icon"></use>
-                </svg>
-                GitHub
-              </a>
-            </li>
-            <li>
-              <a href="https://chat.vite.dev/" target="_blank">
-                <svg
-                  className="button-icon"
-                  role="presentation"
-                  aria-hidden="true"
-                >
-                  <use href="/icons.svg#discord-icon"></use>
-                </svg>
-                Discord
-              </a>
-            </li>
-            <li>
-              <a href="https://x.com/vite_js" target="_blank">
-                <svg
-                  className="button-icon"
-                  role="presentation"
-                  aria-hidden="true"
-                >
-                  <use href="/icons.svg#x-icon"></use>
-                </svg>
-                X.com
-              </a>
-            </li>
-            <li>
-              <a href="https://bsky.app/profile/vite.dev" target="_blank">
-                <svg
-                  className="button-icon"
-                  role="presentation"
-                  aria-hidden="true"
-                >
-                  <use href="/icons.svg#bluesky-icon"></use>
-                </svg>
-                Bluesky
-              </a>
-            </li>
-          </ul>
+        <div>
+          <h2>Our Commitment</h2>
+          <p>
+            We focus on quality, reliability, clear communication, and customer satisfaction
+            on every visit.
+          </p>
         </div>
       </section>
 
-      <div className="ticks"></div>
-      <section id="spacer"></section>
-    </>
-  )
+      <section className="section reviews">
+        <h2>Reviews That Speak for Themselves</h2>
+        <p>“Professional, friendly, and the house looked amazing.”</p>
+        <p>“Easy booking, great communication, and excellent attention to detail.”</p>
+      </section>
+
+      <section id="book" className="section booking">
+        <h2>Book a Cleaning</h2>
+        <form>
+          <input placeholder="Your name" />
+          <input placeholder="Email" />
+          <input placeholder="Phone" />
+          <select>
+            <option>Standard Cleaning</option>
+            <option>Deep Cleaning</option>
+            <option>Move In / Move Out</option>
+            <option>Office Cleaning</option>
+          </select>
+          <textarea placeholder="Tell us about your space"></textarea>
+          <button type="button">Submit Request</button>
+        </form>
+      </section>
+
+      <footer>
+        <p>© 2026 Clean Tangerine. All rights reserved.</p>
+      </footer>
+    </main>
+  );
 }
 
-export default App
+export default App;
